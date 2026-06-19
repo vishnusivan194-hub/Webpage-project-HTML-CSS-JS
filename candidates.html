@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidates | Online Voting System</title>
+    <!-- Using Style classes/IDs, Advanced Typography linked here -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Candidates Page Specific Styles */
+        .role-box {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: var(--box-shadow);
+            margin-bottom: 3rem;
+            text-align: center;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .role-box h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .role-box p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <defs>
+                        <linearGradient id="vibrant-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ec4899" />
+                            <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                E-Democracy
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Election</a></li>
+                <li><a href="candidates.html" class="active">Candidates</a></li>
+                <li><a href="vote.html">Vote Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Know Your Candidates</h2>
+        <p style="text-align: center; margin-bottom: 2rem;">Explore the profiles and manifestos of our prominent leaders
+            before making your decision.</p>
+
+        <div class="role-box">
+            <h3>The Role of the Chief Minister</h3>
+            <p>The Chief Minister is the elected head of government of the state. They are responsible for driving the
+                state's economic development, shaping policies across crucial sectors like education, agriculture, and
+                healthcare, and maintaining law and order. Selecting a visionary leader is vital for the long-term
+                prosperity and growth of Tamil Nadu.</p>
+        </div>
+
+        <!-- CSS Box Model, CSS Layouts (Grid), Transformations & Transitions on Hover -->
+        <section class="candidates-grid">
+
+            <div class="candidate-card" id="cand-1">
+                <img src="vijay.webp" alt="Joseph Vijay">
+                <!-- Advanced Typography -->
+                <h3>Joseph Vijay</h3>
+                <p>Founder of the Tamilaga Vettri Kazhagam (TVK), focusing on social justice, education, and youth
+                    empowerment.</p>
+            </div>
+
+            <div class="candidate-card" id="cand-2">
+                <img src="stalin.webp" alt="M.K.Stalin">
+                <h3>M.K.Stalin</h3>
+                <p>Leader of the Dravida Munnetra Kazhagam (DMK), focusing on social welfare, inclusive growth, and
+                    state development.</p>
+            </div>
+
+            <div class="candidate-card" id="cand-3">
+                <img src="edappadi.webp" alt="Edappadi K. Palaniswamy">
+                <h3>Edappadi K. Palaniswamy</h3>
+                <p>Leader of the All India Anna Dravida Munnetra Kazhagam (AIADMK), focusing on infrastructure
+                    development, agriculture, and regional growth.</p>
+            </div>
+
+            <div class="candidate-card" id="cand-4">
+                <img src="seeman.webp" alt="Seeman">
+                <h3>Seeman</h3>
+                <p>Leader of the Naam Tamilar Katchi (NTK), focusing on Tamil identity, environmental protection, and
+                    farmers’ rights.</p>
+            </div>
+
+            <div class="candidate-card" id="cand-5">
+                <img src="thol.webp" alt="Thol. Thirumavalavan">
+                <h3>Thol. Thirumavalavan</h3>
+                <p>Leader of the Viduthalai Chiruthaigal Katchi (VCK), focusing on social justice, equality, and rights
+                    of marginalized communities.</p>
+            </div>
+
+            <div class="candidate-card" id="cand-6">
+                <img src="ramados.webp" alt="S. Ramadoss">
+                <h3>S. Ramadoss</h3>
+                <p>Founder of the Pattali Makkal Katchi (PMK), focusing on social justice, healthcare, and education
+                    development.</p>
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>Secure Online Voting System</p>
+    </footer>
+
+
+</body>
+
+</html>

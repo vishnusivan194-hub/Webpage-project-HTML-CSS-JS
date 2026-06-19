@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote Now | Online Voting System</title>
+    <!-- Basic Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Vote Page Specific Styles */
+        .vote-form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid rgba(0,0,0,0.05);
+            padding: 3rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.9rem 1.2rem;
+            font-size: 1.05rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            background: rgba(255,255,255,0.9);
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.2);
+            transform: translateY(-1px);
+        }
+
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .radio-option {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .radio-option:hover {
+            background-color: #f8fafc;
+        }
+
+        .radio-option input[type="radio"] {
+            margin-right: 1rem;
+            transform: scale(1.2);
+        }
+
+        #feedback {
+            margin-top: 1.5rem;
+            padding: 1.2rem;
+            border-radius: 12px;
+            display: none;
+            font-weight: 600;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .feedback-success {
+            background-color: #d1fae5;
+            color: #065f46;
+            border: 2px solid #34d399;
+            display: block !important;
+        }
+
+        .feedback-error {
+            background-color: #fee2e2;
+            color: #991b1b;
+            border: 2px solid #f87171;
+            display: block !important;
+        }
+
+        .terms-box {
+            margin-top: 1.5rem;
+            background: #fdf2f8;
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid #fbc2eb;
+        }
+
+        .terms-label {
+            display: flex;
+            align-items: flex-start;
+            font-weight: normal;
+            cursor: pointer;
+            color: var(--text-primary);
+            margin: 0;
+        }
+
+        #termsCert {
+            margin-right: 1rem;
+            margin-top: 0.3rem;
+            transform: scale(1.3);
+        }
+
+        .terms-text {
+            font-size: 0.95rem;
+        }
+
+        .submit-container {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .submit-btn {
+            width: 100%;
+            font-size: 1.1rem;
+            padding: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .vote-form-container {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <defs>
+                        <linearGradient id="vibrant-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ec4899" />
+                            <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                E-Democracy
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Election</a></li>
+                <li><a href="candidates.html">Candidates</a></li>
+                <li><a href="vote.html" class="active">Vote Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Electronic Voting Terminal</h2>
+        <p style="text-align: center; margin-bottom: 2rem;">Please fill out your verified details and select your
+            preferred candidate. All information is secured.</p>
+
+        <!-- HTML Forms, Controls, and JS Validations -->
+        <div class="vote-form-container">
+            <form id="voteForm" novalidate onsubmit="return somefunctionn(event);">
+
+                <div class="form-group">
+                    <label for="voterName">Full Name (As per records):</label>
+                    <input type="text" id="voterName" name="voterName" class="form-control"
+                        placeholder="Enter full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="epicNumber">EPIC Number:</label>
+                    <!-- HTML5 form validation conceptualized, handled rigorously by JS -->
+                    <input type="text" id="epicNumber" name="epicNumber" class="form-control" placeholder="e.g. ABC1234567"
+                        pattern="[A-Za-z]{3}[0-9]{7}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="voterDob">Date of Birth (Must be 18+):</label>
+                    <input type="date" id="voterDob" name="voterDob" class="form-control" required>
+                </div>
+
+                <div class="form-group" style="margin-top: 2rem;">
+                    <label>Select Your Candidate:</label>
+
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input type="radio" name="candidate" value="Joseph Vijay" required>
+                            Joseph Vijay
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="candidate" value="M K Stalin">
+                            M K Stalin
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="candidate" value="Edappadi K. Palaniswamy">
+                            Edappadi K. Palaniswamy
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="candidate" value="Seeman">
+                            Seeman
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="candidate" value="Thol Thirumalavan">
+                            Thol Thirumalavan
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="candidate" value="Ramados">
+                            Ramados
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="candidate" value="None of the above">
+                            None of the above
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group terms-box">
+                    <label class="terms-label">
+                        <input type="checkbox" id="termsCert">
+                        <span class="terms-text">I hereby certify that the information provided is accurate and I am casting this ballot voluntarily, in secret, and without coercion.</span>
+                    </label>
+                </div>
+
+                <div class="submit-container">
+                    <!-- Event Handler attached via JS (submit event) -->
+                    <button type="submit" class="btn submit-btn">Confirm and
+                        Cast Vote</button>
+                </div>
+
+                <!-- DOM Manipulation target block - dynamically controlled by script.js -->
+                <div id="feedback"></div>
+
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>Secure Online Voting System</p>
+    </footer>
+
+    <!-- DOM manipulation and Event Binding -->
+    <script>
+        const feedbackElement = document.getElementById("feedback");
+        const epicPattern = /^[A-Z]{3}[0-9]{7}$/i;
+
+        function getVotedEpics() {
+            return JSON.parse(localStorage.getItem("votedEpics") || "[]");
+        }
+
+        function saveVotedEpic(epic) {
+            const votedEpics = getVotedEpics();
+            votedEpics.push(epic);
+            localStorage.setItem("votedEpics", JSON.stringify(votedEpics));
+        }
+
+        function showFeedback(message, type) {
+            feedbackElement.className = type;
+            feedbackElement.innerHTML = message;
+        }
+
+        function somefunctionn(event) {
+            const voteForm = document.getElementById("voteForm");
+            const voterName = document.getElementById("voterName").value.trim();
+            const epicNumber = document.getElementById("epicNumber").value.trim().toUpperCase();
+            const voterDob = document.getElementById("voterDob").value;
+            const termsCert = document.getElementById("termsCert").checked;
+            const selectedCandidate = document.querySelector('input[name="candidate"]:checked');
+
+            let errors = [];
+
+            if (voterName.length < 3) {
+                errors.push("Name must be at least 3 characters long.");
+            }
+
+            if (!voterDob) {
+                errors.push("Please enter your Date of Birth.");
+            } else {
+                const dobDate = new Date(voterDob);
+                const today = new Date();
+                let age = today.getFullYear() - dobDate.getFullYear();
+                if (
+                    today.getMonth() < dobDate.getMonth() ||
+                    (today.getMonth() === dobDate.getMonth() && today.getDate() < dobDate.getDate())
+                ) {
+                    age--;
+                }
+                if (age < 18) {
+                    errors.push("You must be at least 18 years old to vote.");
+                }
+            }
+
+            if (!epicPattern.test(epicNumber)) {
+                errors.push("Invalid EPIC format (Expected: 3 letters and 7 digits, e.g., 'ABC1234567').");
+            } else if (getVotedEpics().includes(epicNumber)) {
+                errors.push(`EPIC Number ${epicNumber} has already cast a vote!`);
+            }
+
+            if (!selectedCandidate) {
+                errors.push("Please select a candidate to cast your vote.");
+            }
+
+            if (!termsCert) {
+                errors.push("You must certify that your vote is voluntary and accurate.");
+            }
+
+            if (errors.length > 0) {
+                showFeedback(errors.join("<br>"), "feedback-error");
+                return false;
+            }
+
+            saveVotedEpic(epicNumber);
+            return true;
+        }
+    </script>
+</body>
+
+</html>

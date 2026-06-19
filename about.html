@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Election | Online Voting System</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* About Page Specific Styles */
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background: #ffffff;
+            box-shadow: var(--box-shadow);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+        }
+
+        .schedule-table th,
+        .schedule-table td {
+            padding: 1.2rem;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .schedule-table th {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: 600;
+        }
+
+        .schedule-table tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        .about-content {
+            display: block;
+        }
+
+        .about-content img {
+            float: left;
+            margin-right: 2rem;
+            margin-bottom: 1rem;
+            border-radius: var(--border-radius);
+            width: 300px;
+            box-shadow: var(--box-shadow);
+        }
+
+        .about-content p {
+            text-align: justify;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .about-content img {
+                float: none;
+                display: block;
+                margin: 0 auto 1.5rem auto;
+                width: 100%;
+            }
+        }
+
+        /* Schedule Styles */
+        .schedule-header {
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        .schedule-header .sub-text {
+            font-size: 1.2rem;
+            font-weight: normal;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <defs>
+                        <linearGradient id="vibrant-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ec4899" />
+                            <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                E-Democracy
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Election</a></li>
+                <li><a href="candidates.html">Candidates</a></li>
+                <li><a href="vote.html">Vote Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Tamil Nadu Assembly Election 2026 Guidelines</h2>
+        
+        <section class="about-content">
+            <p>Welcome to the digital portal for the Tamil Nadu Assembly Elections 2026. This platform is designed to modernize the electoral process for all 234 Assembly Constituencies, providing voters with a reliable, transparent, and effortlessly accessible way to exercise their democratic rights.</p>
+            <p>Every citizen holding a valid electoral identification card in Tamil Nadu is eligible to participate. Ensure that you have reviewed the manifestos of all candidates prior to casting your digital ballot. Your choice is instrumental in guiding the developmental trajectory of our state.</p>
+            
+            <p>All voting data is anonymized immediately upon submission, maintaining absolute voter privacy. The cryptographic ledger ensures no duplication of votes and high integrity of the democratic process.</p>
+        </section>
+
+        <h2 class="schedule-header">SCHEDULE FOR TAMIL NADU<br><span class="sub-text">(All 234 Assembly Constituencies)</span></h2>
+
+        <table class="schedule-table">
+            <thead>
+                <tr>
+                    <th>Poll Events</th>
+                    <th class="text-center">Date and Day</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Date of Issue of Gazette Notification</td>
+                    <td class="text-center">30.03.2026<br>(Monday)</td>
+                </tr>
+                <tr>
+                    <td>Last Date for making Nominations</td>
+                    <td class="text-center">06.04.2026<br>(Monday)</td>
+                </tr>
+                <tr>
+                    <td>Date for the scrutiny of Nominations</td>
+                    <td class="text-center">07.04.2026<br>(Tuesday)</td>
+                </tr>
+                <tr>
+                    <td>Last date for the withdrawal of candidatures</td>
+                    <td class="text-center">09.04.2026<br>(Thursday)</td>
+                </tr>
+                <tr style="font-weight: bold;">
+                    <td>Date of Poll</td>
+                    <td class="text-center">23.04.2026<br>(Thursday)</td>
+                </tr>
+                <tr>
+                    <td>Date of Counting</td>
+                    <td class="text-center">04.05.2026<br>(Monday)</td>
+                </tr>
+                <tr>
+                    <td>Date before which election shall be completed</td>
+                    <td class="text-center">06.05.2026<br>(Wednesday)</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </main>
+
+    <footer>
+        <p>Secure Online Voting System</p>
+    </footer>
+
+</body>
+</html>

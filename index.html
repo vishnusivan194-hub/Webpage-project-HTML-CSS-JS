@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Democracy | Online Voting System</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Home Page Specific Styles */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 5rem 2rem;
+            background: #ffffff;
+            border: 1px solid rgba(0,0,0,0.05);
+            box-shadow: var(--box-shadow);
+            border-radius: var(--border-radius);
+            margin-bottom: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-weight: 700;
+            background: -webkit-linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin-bottom: 2rem;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Additional Index Styles */
+        .govt-logo {
+            max-width: 300px;
+            width: 100%;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        .works-section {
+            margin-top: 4rem;
+            text-align: center;
+            background: #ffffff;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: var(--box-shadow);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .works-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .info-card h3 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .info-card p {
+            color: var(--text-secondary);
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <defs>
+                        <linearGradient id="vibrant-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ec4899" />
+                            <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                E-Democracy
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Election</a></li>
+                <li><a href="candidates.html">Candidates</a></li>
+                <li><a href="vote.html">Vote Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Shape the Future. <em>Make Your Voice Heard.</em></h1>
+            <p><strong>Democracy</strong> is not a spectator sport. Learn about our candidates, read through their manifestos, and cast your vote securely on our new digital platform.</p>
+            <a href="vote.html" class="btn">Cast Your Vote Securely</a>
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <img src="TNgov.webp" alt="Tamil Nadu Government Logo" class="govt-logo">
+            </div>
+        </section>
+        
+        <!-- Feature Highlights -->
+        <section class="candidates-grid" style="margin-top: 4rem;">
+            <div class="candidate-card" style="border-top-color: #3b82f6;">
+                <h3>Fast & Secure</h3>
+                <p>Digital encryption ensures your ballot is completely anonymous and securely processed.</p>
+            </div>
+            <div class="candidate-card" style="border-top-color: #10b981;">
+                <h3>Accessible Anywhere</h3>
+                <p>Vote from the comfort of your own home, eliminating lines and making the process accessible to all.</p>
+            </div>
+            <div class="candidate-card" style="border-top-color: #f59e0b;">
+                <h3>Direct Results</h3>
+                <p>Witness live tracking and transparent results right on the platform once polls close.</p>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="works-section">
+            <h2 style="margin-top: 0; margin-bottom: 2rem;">How Digital Voting Works</h2>
+            <div class="works-grid">
+                <div class="info-card">
+                    <h3>1. Verify Details</h3>
+                    <p>Provide your official EPIC number to authenticate your identity securely.</p>
+                </div>
+                <div class="info-card">
+                    <h3>2. Review Candidates</h3>
+                    <p>Read through the profiles and manifestos to make an informed choice.</p>
+                </div>
+                <div class="info-card">
+                    <h3>3. Cast Vote</h3>
+                    <p>Submit your ballot. It is encrypted instantly to ensure total anonymity.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Secure Online Voting System</p>
+    </footer>
+
+</body>
+</html>
